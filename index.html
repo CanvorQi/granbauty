@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>GranbauTy</title>
+  <meta name="description" content="Tarayıcıda, telefonda ve çevrimdışı oynanabilen piksel çiftlik oyunu.">
+  <meta name="theme-color" content="#24502c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="GranbauTy">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <canvas id="view" aria-label="Oyun alanı"></canvas>
+
+  <main id="menu">
+    <h1>GranbauTy</h1>
+    <nav>
+      <button id="continue" class="btn" type="button" disabled>Devam</button>
+      <button id="new" class="btn" type="button">Yeni oyun</button>
+      <button id="settings" class="btn" type="button">Ayarlar</button>
+      <button id="about" class="btn" type="button">Hakkında</button>
+    </nav>
+  </main>
+
+  <section id="hud" hidden>
+    <div id="status">
+      <div class="plate" id="rank">
+        <img class="icon" id="hoe" alt="Çapa">
+        <div>
+          <div class="line"><b id="level"></b><span id="xp"></span></div>
+          <div class="bar"><i id="xpbar"></i></div>
+        </div>
+      </div>
+      <div class="plate"><img class="icon" data-src="coin" alt="Altın"><b id="coin"></b></div>
+      <div class="plate" id="bag">
+        <img class="icon" data-src="bag" alt="Çanta">
+        <div><b id="bagtext"></b><div class="bar"><i id="bagbar"></i></div></div>
+      </div>
+    </div>
+    <button id="pause" class="btn" type="button" aria-label="Mola"><i></i><i></i></button>
+    <p id="goal" class="plate"></p>
+    <div id="items"></div>
+    <button id="action" class="idle" type="button"><img id="actionicon" alt=""><span id="actionlabel"></span></button>
+  </section>
+  <div id="joystick"><i></i></div>
+
+  <div id="modal" hidden><section id="panel" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+  <div id="toasts" role="status"></div>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+</body>
+</html>

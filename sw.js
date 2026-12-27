@@ -1,11 +1,13 @@
 // Bump CACHE on every release, otherwise returning players keep the old files.
 const PREFIX = 'granbauty-';
-const CACHE = `${PREFIX}1.0.0`;
+const CACHE = `${PREFIX}1.0.1`;
 const FILES = [
   './',
   'index.html',
   'manifest.webmanifest',
   'css/style.css',
+  'Studio_icon_big.png',
+  'js/splash.js',
   'js/main.js',
   'js/data.js',
   'js/state.js',
